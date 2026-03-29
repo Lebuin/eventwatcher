@@ -1,0 +1,1 @@
+- Use uv for package management and running scripts.

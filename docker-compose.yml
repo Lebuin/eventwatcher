@@ -1,0 +1,9 @@
+services:
+  eventwatcher:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./src:/app/src
+      - ./db:/app/db
